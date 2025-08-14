@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Portfolio - Karthik</title>
+  <link rel="stylesheet" href="style1.css" />
+</head>
+<body>
+  <header>Karthik</header>
+
+  <nav>
+    <ul>
+      <li class="active">Home</li>
+      <li>About</li>
+      <li>Contact</li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <div class="profile-section">
+      <img src="" alt="Karthik" />
+    </div>
+
+    <div class="content">
+      <div class="card">
+        <h2>About Me</h2>
+        <p>
+          I am a passionate Machine Learning engineer, with skills to train models and deploy them into websites or transform them into apps.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Projects</h2>
+
+        <button class="project-btn" onclick="toggleDetails('proj1')">Employee Salary Prediction</button>
+        <div id="proj1" class="project-details">
+          A machine learning project that predicts employee salaries using regression models based on employee data.
+        </div>
+
+        <button class="project-btn" onclick="toggleDetails('proj2')">Garbage classification</button>
+        <div id="proj2" class="project-details">
+          An application using Mobilenet and efficient net training the model by giving input as different types of waste and identifying the waste using that model.
+        </div>
+
+     
+      </div>
+
+      <div class="card">
+        <h2>Technical Skills</h2>
+        <p>C</p>
+        <p>Java</p>
+        <p>Python</p>
+        <p>Front End Web Development</p>
+        <p>React JS</p>
+      </div>
+
+      <div class="card">
+        <h2>Education</h2>
+        <p><strong>Bachelor of Technology (B.Tech)</strong> - Computer Science Engineering (Artificial Intelligence and Machine Learning)</p>
+        <p>Madanapalle Institute of Technologies and Sciences</p>
+        <p>Graduation Year: 2027</p>
+        <p>CGPA: 9.01/10</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>&copy; 2025 All Rights Reserved</footer>
+
+  <script>
+    function toggleDetails(id) {
+      const elem = document.getElementById(id);
+      elem.style.display = elem.style.display === 'block' ? 'none' : 'block';
+    }
+  </script>
+</body>
+</html>
+
